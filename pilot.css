@@ -1,0 +1,317 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body,
+html {
+  padding: 0;
+  font-family: "poppins";
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #10182c;
+  color: white;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.navlink {
+  color: #d1d5db;
+  text-decoration: none;
+}
+
+.herosection {
+  display: flex;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 80px;
+  padding-right: 80px;
+  background-color: #141c27;
+}
+
+.herosectiondiv {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+
+  text-decoration: double;
+  text-size-adjust: 20px;
+}
+
+.herosectionimage {
+  width: 100%;
+  height: 500px;
+}
+
+.pilotsection {
+
+}
+
+.welcome {
+  color: #3a98fa;
+}
+
+.herosectionh1 {
+  color: rgb(244, 246, 247);
+}
+.herosectionspan {
+  color: #3a98fa;
+}
+
+.herosectionp {
+  color: rgb(171, 165, 165);
+}
+
+.learnmorebtn {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
+
+.learnmorebtn:hover {
+  background-color: transparent;
+  border: 2px solid white;
+}
+
+.intouchbtn {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #5694e1;
+  border: 2px solid #5694e1;
+}
+.herobtns {
+  display: flex;
+  gap: 20px;
+}
+
+.psecion {
+  color: rgb(181, 177, 177);
+
+  font-size: medium;
+}
+
+.aboutmesection {
+  background-color: #141c27;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.aboutmeh1 {
+  color: rgb(247, 249, 251);
+}
+
+.professionalh2 {
+  color: aliceblue;
+}
+
+.start {
+  color: rgb(255, 255, 255);
+}
+
+.aboutsectiondiv {
+  display: flex;
+}
+
+.yearsection {
+}
+
+.seniorsec {
+  background-color: #141c27;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.cap {
+  color: rgb(252, 252, 253);
+}
+
+.pags {
+  color: rgb(155, 154, 154);
+}
+
+.comerialsec {
+  background-color: #141c27;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.lets-connect-section {
+  background-color: #141c27;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  color: rgb(255, 255, 255);
+}
+
+.certificationscontainer {
+  display: flex;
+  gap: 40px;
+
+  color: rgb(251, 251, 255);
+  justify-content: center;
+}
+
+.skillcard {
+  background-color: #263141;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  border-radius: 20px;
+}
+
+.comerialsec h1 {
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+.skillcard ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skillcard ul li {
+  margin: 0;
+  padding: 0;
+
+  color: rgb(201, 195, 195);
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+}
+
+.contact-info-card {
+  background-color: #263141;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  padding-left: 60px;
+  padding-right: 60px;
+  border-radius: 10px;
+}
+
+.contact-info-card a {
+  color: rgb(225, 225, 244);
+}
+
+.lets-connect,
+.lets-connect-p {
+  text-align: center;
+}
+
+.call-button {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 10px;
+  background-color: rgb(10, 88, 231);
+  color: white;
+  font-weight: 800;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.pilotsection {
+  width: 50%;
+}
+
+.start {
+  width: 50%;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.yearsection {
+  background: #293548;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+}
+
+.yearsection h2 {
+  color: #60a5fa;
+}
+
+.yearsection p {
+}
+
+.seniorsec h2 {
+  color: white;
+}
+
+.experience-card {
+  border-radius: 10px;
+  border-left: 10px solid #60a5fa;
+  padding-left: 30px;
+}
+
+.exp-date {
+  color: #7293da;
+}
+
+@media screen and (max-width: 600px) {
+  .herosection {
+    flex-direction: column;
+  }
+  .herosectiondiv {
+    width: 100%;
+  }
+
+  .aboutsectiondiv {
+    flex-direction: column;
+  }
+  .start {
+    width: 100%;
+  }
+
+  .certificationscontainer {
+    flex-direction: column;
+  }
+  .contact-info {
+    flex-direction: column;
+  }
+
+  .skillcard{
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .contact-info-card{
+    margin-left:20px ;
+    margin-right:20px ;
+  }
+
+
+  .pilotsection{
+   width: 100%
+   ;
+  }
+}
+
+
+
